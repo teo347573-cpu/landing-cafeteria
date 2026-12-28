@@ -2,7 +2,8 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
     <link rel="stylesheet" href="styles.css">
     <title>Café Origen — Barra de Café de Especialidad</title>
 </head>
@@ -25,7 +26,7 @@
         <a href="#top" class="links" data-i18n="navHome">Inicio</a>
     <a href="#favoritos" class="links" data-i18n="navFavorites">Favoritos</a>
         <a href="#sedes" class="links" data-i18n="navLocations">Sedes</a>
-    <a href="#contacto" class="links" data-i18n="navContact">Contacto</a>
+        <a href="#contacto" class="links" data-i18n="navContact">Contacto</a>
     </nav>
 
     <div class="nav-actions">
@@ -33,15 +34,6 @@
         <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
             <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
-
-    <div class="whatsapp">
-        <a href="https://wa.me/573000000000" class="btn-whatsapp" target="_blank" rel="noopener">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.426 9.863-9.864.001-2.63-1.023-5.101-2.881-6.961-1.859-1.861-4.331-2.885-6.967-2.886-5.438 0-9.863 4.427-9.866 9.865-.001 1.748.461 3.454 1.339 4.966l-.995 3.633 3.682-.965zm11.196-7.513c-.302-.15-1.786-.881-2.063-.982-.276-.1-.478-.15-.678.15-.2.3-.775.982-.95 1.183-.175.2-.35.225-.652.075-.302-.15-1.275-.47-2.428-1.498-.897-.8-1.503-1.787-1.679-2.088-.175-.302-.019-.465.132-.615.136-.135.302-.35.453-.526.151-.175.201-.3.302-.5.101-.2.05-.376-.025-.526-.075-.15-.678-1.633-.929-2.238-.244-.588-.493-.509-.678-.518-.175-.008-.376-.01-.578-.01-.2 0-.526.075-.801.376-.276.302-1.054 1.029-1.054 2.509 0 1.48 1.079 2.91 1.229 3.111.15.2 2.124 3.243 5.146 4.545.719.31 1.28.496 1.717.635.722.23 1.38.197 1.9.119.579-.087 1.786-.73 2.037-1.434.252-.703.252-1.305.176-1.433-.075-.127-.276-.201-.578-.352z"/>
-            </svg>
-            <span>WhatsApp</span>
-        </a>
-    </div>
     </div>
 </header>
 
@@ -59,9 +51,9 @@
     </div>
 
     <div class="hero-collage">
-        <img src="fotos/cafe-1.jpg" alt="Extracción de espresso en barra" data-i18n-alt="altCafe1">
-        <img src="fotos/cafe-2.jpg" alt="Granos de café tostados" data-i18n-alt="altCafe2">
-        <img src="fotos/cafe-3.jpg" alt="Vertido de latte art" data-i18n-alt="altCafe3">
+        <img src="fotos/cafe-1.jpg" alt="Granos de café tostados" data-i18n-alt="altCafe1">
+        <img src="fotos/cafe-2.jpg" alt="Espresso en vaso de vidrio" data-i18n-alt="altCafe2">
+        <img src="fotos/cafe-3.jpg" alt="Taza de café negro" data-i18n-alt="altCafe3">
     </div>
     </main>
 
@@ -69,33 +61,33 @@
 <section id="favoritos" class="favoritos">
     <div class="subs">
         <h2 data-i18n="favTitle">Favoritos de la Barra</h2>
-        <p data-i18n="favDesc">Los más pedidos por nuestra comunidad en Bogotá y Soacha.</p>
+        <p data-i18n="favDesc">Selección de referencia de la carta en Bogotá y Soacha.</p>
     </div>
 
     <div class="fila-favoritos">
         <div class="box box2">
-        <img src="fotos/cafe-4.jpeg" alt="Espresso Doble">
+        <img src="fotos/cafe-4.jpeg" alt="Espresso Doble" data-i18n-alt="altItem1">
             <span class="precio">$12.000 COP</span>
         <h3 data-i18n="item1Title">Espresso Doble</h3>
             <p data-i18n="item1Desc">Notas de cacao y frutos rojos.</p>
         </div>
 
     <div class="box box3">
-        <img src="fotos/cafe-5.jpeg" alt="Capuchino de la Casa">
+        <img src="fotos/cafe-5.jpeg" alt="Capuchino de la Casa" data-i18n-alt="altItem2">
             <span class="precio">$12.000 COP</span>
         <h3 data-i18n="item2Title">Capuchino de la Casa</h3>
             <p class="capuchino" data-i18n="item2Desc">Espresso de origen con leche vaporizada al punto para textura sedosa.</p>
     </div>
 
         <div class="box box4">
-        <img src="fotos/cafe-6.jpeg" alt="Filtrado V60">
+        <img src="fotos/cafe-6.jpeg" alt="Filtrado V60" data-i18n-alt="altItem3">
             <span class="precio">$12.000 COP</span>
         <h3 data-i18n="item3Title">Filtrado V60</h3>
             <p class="filtrado-v60" data-i18n="item3Desc">Método artesanal que resalta acidez suave, dulzor y aromas frutales.</p>
         </div>
 
     <div class="box box5">
-        <img src="fotos/cafe-7.jpeg" alt="Cold Brew de Origen">
+        <img src="fotos/foto7.jpg" alt="Cold Brew de Origen" data-i18n-alt="altItem4">
             <span class="precio">$14.000 COP</span>
         <h3 data-i18n="item4Title">Cold Brew</h3>
             <p data-i18n="item4Desc">Infusión en frío por 18 horas, limpia y con notas a panela.</p>
@@ -112,7 +104,7 @@
 
     <div class="fila-sedes">
         <article class="sede-card">
-        <img src="fotos/cafe-7.jpeg" alt="Sede Bogotá">
+        <img src="fotos/cafe-2.jpg" alt="Sede Bogotá" data-i18n-alt="altSedeBogota">
             <div>
             <h3 data-i18n="loc1Title">Sede Bogotá</h3>
                 <p data-i18n="loc1Addr">Cl. 63 # 9-45, Chapinero</p>
@@ -121,28 +113,52 @@
         </article>
 
     <article class="sede-card">
-        <img src="fotos/cafe-7.jpeg" alt="Sede Soacha">
+        <img src="fotos/cafe-7.jpeg" alt="Sede Soacha" data-i18n-alt="altSedeSoacha">
             <div>
             <h3 data-i18n="loc2Title">Sede Soacha</h3>
-                <p data-i18n="loc2Addr">Cra. 7 # 13-23, Centro Soacha (demo)</p>
+                <p data-i18n="loc2Addr">Cra. 7 # 13-23, Centro Soacha</p>
             <span data-i18n="loc2Hours">Lun – Sáb: 7:30 AM – 8:00 PM · Dom: 8:00 AM – 6:00 PM</span>
             </div>
     </article>
+</div>
+</section>
+
+
+<section id="contacto" class="contacto">
+    <div class="subs">
+        <h2 data-i18n="contactTitle">Escríbenos</h2>
+        <p data-i18n="contactDesc">Déjanos un mensaje para pedidos o eventos.</p>
     </div>
-    </section>
 
+    <form id="form-contacto" class="form-contacto" aria-describedby="form-demo">
+        <p id="form-demo" class="form-demo" data-i18n="formDemo">Aviso: esto es una demo. El formulario no recopila ni guarda datos reales; nada se envía a ningún servidor.</p>
 
-<footer id="contacto" class="footer">
+        <label for="nombre" data-i18n="formName">Nombre</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+
+        <label for="correo" data-i18n="formEmail">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" autocomplete="email" required>
+
+        <label for="mensaje" data-i18n="formMessage">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="3" required></textarea>
+
+        <button type="submit" class="btn-primary btn-submit" data-i18n="formSubmit">Enviar mensaje</button>
+        <p id="form-status" class="form-status" data-i18n="formSuccess" role="status" aria-live="polite" hidden></p>
+    </form>
+</section>
+
+<footer class="footer">
     <div class="footer-inner">
         <div>
         <strong>Café Origen</strong>
             <p data-i18n="footerDesc">Tostión artesanal y barra de especialidad en Bogotá y Soacha.</p>
+            <p class="demo-note" data-i18n="footerDemo">Proyecto de demostración: precios, horarios y direcciones son ficticios o de referencia.</p>
         </div>
-        <div class="footer-links">
+    <div class="footer-links">
         <a href="#top" data-i18n="navHome">Inicio</a>
         <a href="#favoritos" data-i18n="navFavorites">Favoritos</a>
         <a href="#sedes" data-i18n="navLocations">Sedes</a>
-        <a href="https://wa.me/573000000000" class="footer-wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
     </div>
     </div>
 </footer>

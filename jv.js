@@ -9,11 +9,17 @@ const textos = {
         heroDesc: "Café Origen es una barra de café de especialidad en Bogotá y Soacha, tostado de origen y servido en cada taza.",
         ctaFavs: "Ver favoritos",
         ctaLocations: "Ver sedes",
-        altCafe1: "Extracción de espresso en barra",
-        altCafe2: "Granos de café tostados",
-        altCafe3: "Vertido de latte art",
+        altCafe1: "Granos de café tostados",
+        altCafe2: "Espresso en vaso de vidrio",
+        altCafe3: "Taza de café negro",
+        altItem1: "Espresso Doble",
+        altItem2: "Capuchino de la Casa",
+        altItem3: "Filtrado V60",
+        altItem4: "Cold Brew de Origen",
+        altSedeBogota: "Sede Bogotá",
+        altSedeSoacha: "Sede Soacha",
         favTitle: "Favoritos de la Barra",
-        favDesc: "Los más pedidos por nuestra comunidad en Bogotá y Soacha.",
+        favDesc: "Selección de referencia de la carta en Bogotá y Soacha.",
         item1Title: "Espresso Doble",
         item1Desc: "Notas de cacao y frutos rojos.",
         item2Title: "Capuchino de la Casa",
@@ -28,9 +34,18 @@ const textos = {
         loc1Addr: "Cl. 63 # 9-45, Chapinero",
         loc1Hours: "Lun – Sáb: 7:00 AM – 8:00 PM",
         loc2Title: "Sede Soacha",
-        loc2Addr: "Cra. 7 # 13-23, Centro Soacha (demo)",
+        loc2Addr: "Cra. 7 # 13-23, Centro Soacha",
         loc2Hours: "Lun – Sáb: 7:30 AM – 8:00 PM · Dom: 8:00 AM – 6:00 PM",
-        footerDesc: "Tostión artesanal y barra de especialidad en Bogotá y Soacha."
+        footerDesc: "Tostión artesanal y barra de especialidad en Bogotá y Soacha.",
+        footerDemo: "Proyecto de demostración: precios, horarios y direcciones son ficticios o de referencia.",
+        contactTitle: "Escríbenos",
+        contactDesc: "Déjanos un mensaje para pedidos o eventos.",
+        formDemo: "Aviso: esto es una demo. El formulario no recopila ni guarda datos reales; nada se envía a ningún servidor.",
+        formName: "Nombre",
+        formEmail: "Correo electrónico",
+        formMessage: "Mensaje",
+        formSubmit: "Enviar mensaje",
+        formSuccess: "¡Gracias! Tu mensaje quedó confirmado solo en esta pantalla: es una demo y no se envió ni guardó ningún dato."
     },
     en: {
         pageTitle: "Café Origen — Specialty Coffee Bar",
@@ -42,11 +57,17 @@ const textos = {
         heroDesc: "Café Origen is a specialty coffee bar in Bogotá and Soacha, single-origin roasted and poured fresh in every cup.",
         ctaFavs: "See favorites",
         ctaLocations: "See locations",
-        altCafe1: "Espresso extraction at the bar",
-        altCafe2: "Roasted coffee beans",
-        altCafe3: "Latte art pouring",
+        altCafe1: "Roasted coffee beans",
+        altCafe2: "Espresso in glass cup",
+        altCafe3: "Black coffee cup",
+        altItem1: "Double Espresso",
+        altItem2: "House Cappuccino",
+        altItem3: "V60 Pour-Over",
+        altItem4: "Single-Origin Cold Brew",
+        altSedeBogota: "Bogotá Location",
+        altSedeSoacha: "Soacha Location",
         favTitle: "House Favorites",
-        favDesc: "Most ordered by our community in Bogotá and Soacha.",
+        favDesc: "Sample menu selection in Bogotá and Soacha.",
         item1Title: "Double Espresso",
         item1Desc: "Notes of cacao and red berries.",
         item2Title: "House Cappuccino",
@@ -61,16 +82,27 @@ const textos = {
         loc1Addr: "Cl. 63 # 9-45, Chapinero",
         loc1Hours: "Mon – Sat: 7:00 AM – 8:00 PM",
         loc2Title: "Soacha Location",
-        loc2Addr: "Cra. 7 # 13-23, Downtown Soacha (demo)",
+        loc2Addr: "Cra. 7 # 13-23, Downtown Soacha",
         loc2Hours: "Mon – Sat: 7:30 AM – 8:00 PM · Sun: 8:00 AM – 6:00 PM",
-        footerDesc: "Artisanal roasting and specialty coffee bar in Bogotá and Soacha."
+        footerDesc: "Artisanal roasting and specialty coffee bar in Bogotá and Soacha.",
+        footerDemo: "Demo project: prices, hours, and addresses are fictional or for reference.",
+        contactTitle: "Write to us",
+        contactDesc: "Leave us a message for orders or events.",
+        formDemo: "Notice: this is a demo. The form does not collect or store real data; nothing is sent to any server.",
+        formName: "Name",
+        formEmail: "Email",
+        formMessage: "Message",
+        formSubmit: "Send message",
+        formSuccess: "Thanks! Your message was confirmed on this screen only: this is a demo and nothing was sent or stored."
     }
 };
 
 const botonesIdioma = document.querySelectorAll(".lang-btn");
+let idiomaActual = "es";
 
 function cambiarIdioma(idioma) {
     const t = textos[idioma] || textos.es;
+    idiomaActual = idioma;
     document.documentElement.lang = idioma;
     document.title = t.pageTitle;
 
@@ -93,3 +125,14 @@ botonesIdioma.forEach(btn => {
 });
 
 cambiarIdioma(localStorage.getItem("idiomaCafe") || "es");
+
+const formulario = document.getElementById("form-contacto");
+const estadoFormulario = document.getElementById("form-status");
+
+formulario.addEventListener("submit", (e) => {
+    e.preventDefault();
+    formulario.reset();
+    const t = textos[idiomaActual] || textos.es;
+    estadoFormulario.textContent = t.formSuccess;
+    estadoFormulario.hidden = false;
+});
